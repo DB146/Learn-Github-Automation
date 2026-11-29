@@ -84,6 +84,11 @@ m.youtube.com##.yt-searchbox-suggestions-container
 m.youtube.com##.player-middle-controls-prev-next-button.icon-button
 ! YT - Subscription - Shorts
 m.youtube.com##ytm-rich-section-renderer
+! YT - Control - Recommendation
+youtube.com##.ytFullscreenVideoRecommendationsHost
+! YT Music - Premium Popup
+music.youtube.com##tp-yt-paper-dialog.style-scope.ytmusic-popup-container
+
 
 ! DOL - Tự học - Banner
 tuhoc.dolenglish.vn##.junior-promotion-banner
