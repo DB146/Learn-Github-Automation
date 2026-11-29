@@ -4,9 +4,9 @@
 !Allow
 @@adguard-dns.io
 !Regex
-xn--
-docln
-bigo
+/xn--/
+/docln/
+/bigo/
 
 !Time Wasting
 !!Newspaper
