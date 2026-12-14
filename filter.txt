@@ -43,7 +43,11 @@ www.reddit.com##.justify-between.items-center.flex-wrap.flex.pt-md
 ! Reddit - Search - Profile + Communities
 www.reddit.com##.my-md.p-md.h-min.bg-neutral-background-weak.rounded-4
 ! Reddit - Comment - Show More
-www.reddit.com##button[rpl][type][actioned]
+www.reddit.com##button.button-small.button-brand.items-center.justify-center
+! Reddit - Comment - Other Post
+www.reddit.com##faceplate-partial.block.py-xs
+www.reddit.com##ul[data-faceplate-tracking-context][actioned]
+
 
 
 
