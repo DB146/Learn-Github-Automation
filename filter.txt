@@ -136,8 +136,6 @@ docln.net##.last-topics
 !docln.net##.see-more
 !Docln - Home - Top
 docln.net###mainpart > div.container:nth-of-type(1) > div.row:nth-of-type(2) > .col-12.col-lg-9
-!Docln - Home - Bình luận gần đây
-docln.net##div.container:nth-of-type(3) > div.row:nth-of-type(1) > .col-12.col-lg-3
 !Docln - Home - Lịch sử
 !docln.net##div.row:nth-of-type(2) > .col-12.col-lg-3
 !Docln - Home - Dịch + AI
@@ -150,6 +148,15 @@ docln.net##.bottom-part.at-index
 docln.net##.container.pad-top-40
 ! Docln - Home - Random Recommendation
 docln.net##.rounded-lg.overflow-hidden.mb-8.index-section
+! Footer
+docln.net###footer
+! Docln - Home - Bình luận gần đây
+docln.net###recent-comments
+! AI
+docln.net##section.index-section.thumb-section-flow.last-chapter.translation.three-row
+
+
+
 ! STV - Homepage - Except History
 sangtacviet.com##.tmc-home-section
 
