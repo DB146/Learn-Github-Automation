@@ -47,7 +47,8 @@ www.reddit.com##button.button-small.button-brand.items-center.justify-center
 ! Reddit - Comment - Other Post
 www.reddit.com##faceplate-partial.block.py-xs
 www.reddit.com##ul[data-faceplate-tracking-context][actioned]
-
+! Reddit - Subreddit - Feed
+www.reddit.com###i18n-shreddit-feed-content
 
 
 
