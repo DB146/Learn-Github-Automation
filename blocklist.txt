@@ -5,7 +5,6 @@
 @@adguard-dns.io
 !Regex
 /xn--/
-/docln/
 /bigo/
 
 !Time Wasting
@@ -26,7 +25,7 @@ voz.vn
 
 !!Short
 /tiktok/
-instagram.com
+/instagram/
 
 !!Video
 twitch.tv
@@ -34,7 +33,7 @@ patreon.com
 
 !Wall Of Shame
 fandom.com
-pinterest.com
+/pinterest/
 
 !Zalo
 fiza.ai
