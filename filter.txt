@@ -139,7 +139,9 @@ docln.net###mainpart > div.container:nth-of-type(1) > div.row:nth-of-type(2) > .
 !Docln - Home - Bình luận gần đây
 docln.net##div.container:nth-of-type(3) > div.row:nth-of-type(1) > .col-12.col-lg-3
 !Docln - Home - Lịch sử
-docln.net##div.row:nth-of-type(2) > .col-12.col-lg-3
+!docln.net##div.row:nth-of-type(2) > .col-12.col-lg-3
+!Docln - Home - Dịch + AI
+docln.net##section.index-section.thumb-section-flow.last-chapter.one-row
 !Docln - Home - Truyện dịch
 docln.net##.index-section.thumb-section-flow.last-chapter.original.one-row
 !Docln - Home - Truyện vừa đăng + Theo dõi nhiều
@@ -151,7 +153,8 @@ docln.net##.rounded-lg.overflow-hidden.mb-8.index-section
 ! STV - Homepage - Except History
 sangtacviet.com##.tmc-home-section
 
-
+! FB - Discovery
+www.facebook.com##div.x78zum5.xdt5ytf.xl56j7k.xijc0j3.xks1lvy.xq1608w.xv6dui
 !Fullblock
 !docln.net##body
 docln.com##body
