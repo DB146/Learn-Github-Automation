@@ -93,7 +93,12 @@ m.youtube.com##ytm-rich-section-renderer
 youtube.com##.ytFullscreenVideoRecommendationsHost
 ! YT Music - Premium Popup
 music.youtube.com##tp-yt-paper-dialog.style-scope.ytmusic-popup-container
+! YT Music - Homepage
+music.youtube.com##img.image.style-scope.ytmusic-fullbleed-thumbnail-renderer
+music.youtube.com##ytmusic-section-list-renderer.style-scope.ytmusic-browse-response
 
+! AiStudio - Self Promotion
+aistudio.google.com##div.promo-card-wrapper.ng-star-inserted
 
 ! DOL - Tự học - Banner
 tuhoc.dolenglish.vn##.junior-promotion-banner
