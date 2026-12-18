@@ -97,17 +97,20 @@ music.youtube.com##tp-yt-paper-dialog.style-scope.ytmusic-popup-container
 music.youtube.com##img.image.style-scope.ytmusic-fullbleed-thumbnail-renderer
 music.youtube.com##ytmusic-section-list-renderer.style-scope.ytmusic-browse-response
 
+! Bentopdf - Sponsor
+bentopdf.com###donation-ribbon
+bentopdf.com###ads-section
+
 ! AiStudio - Self Promotion
-aistudio.google.com##div.promo-card-wrapper.ng-star-inserted
+aistudio.google.com##ms-navbar-disclaimer.ng-star-inserted.has-disclaimer-slot
 
 ! DOL - Tự học - Banner
 tuhoc.dolenglish.vn##.junior-promotion-banner
 tuhoc.dolenglish.vn###referral-share-banner
 tuhoc.dolenglish.vn##.section-promotion-expired-short-no
 
-! DOL - Widget - Book
+! DOL - Widget
 tuhoc.dolenglish.vn##[class*="FABLandingHome__Container"]
-! DOL - Widget - Contact
 tuhoc.dolenglish.vn##[class*="ContactDol__Container"]
 
 ! Study4 - Widget
