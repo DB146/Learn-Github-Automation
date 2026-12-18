@@ -73,8 +73,24 @@ downloads.zdnet.de
 softonic.com
 
 ! Software / Apps
-/(^|\.)(opera|mcafee|mcafeemobilesecurity|mcafeewebadvisor|avast|avg|gendigital|norton|nortonlifelock|avira|ccleaner|ccleanercloud|privateinternetaccess)\.com$/$important
-/(^|\.)(expressvpn|zenmate|cyberghostvpn|kape|vpnmentor|wizcase|kik|360totalsecurity|ipcgames)\.com$/$important
+||*opera*^
+||*mcafee*^
+||*avast*^
+||*avg*^
+||*gendigital*^
+||*norton*^
+||*avira*^
+||*ccleaner*^
+||*privateinternetaccess*^
+||*expressvpn*^
+||*zenmate*^
+||*cyberghostvpn*^
+||*kape*^
+||*vpnmentor*^
+||*wizcase*^
+||*kik*^
+||*360totalsecurity*^
+||*ipcgames*^
 
 !Fake
 ublockorigin.com
