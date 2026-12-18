@@ -102,6 +102,7 @@ bentopdf.com###donation-ribbon
 bentopdf.com###ads-section
 
 ! AiStudio - Self Promotion
+aistudio.google.com##ms-navbar-promo-card
 aistudio.google.com##ms-navbar-disclaimer.ng-star-inserted.has-disclaimer-slot
 
 ! DOL - Tự học - Banner
