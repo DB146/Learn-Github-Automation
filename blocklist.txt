@@ -69,7 +69,25 @@ download.com
 downloads.zdnet.de
 softonic.com
 
-
+! Software / Apps
+||*opera*^
+||*mcafee*^
+||*avast*^
+!||*avg*^
+||*gendigital*^
+||*norton*^
+||*avira*^
+||*ccleaner*^
+||*privateinternetaccess*^
+||*expressvpn*^
+||*zenmate*^
+||*cyberghostvpn*^
+||*kape*^
+||*vpnmentor*^
+||*wizcase*^
+!||*kik*^
+||*360totalsecurity*^
+||*ipcgames*^
 
 !Fake
 ublockorigin.com
