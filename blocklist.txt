@@ -6,6 +6,11 @@
 !Regex
 /xn--/
 /bigo/
+/tiktok/
+/instagram/
+/fandom/
+/pinterest/
+/docln/
 
 !Time Wasting
 !!Newspaper
@@ -23,17 +28,9 @@ threads.com
 !facebook.com
 voz.vn
 
-!!Short
-/tiktok/
-/instagram/
-
 !!Video
 twitch.tv
 patreon.com
-
-!Wall Of Shame
-/fandom/
-/pinterest/
 
 !Zalo
 fiza.ai
@@ -72,25 +69,7 @@ download.com
 downloads.zdnet.de
 softonic.com
 
-! Software / Apps
-||*opera*^
-||*mcafee*^
-||*avast*^
-||*avg*^
-||*gendigital*^
-||*norton*^
-||*avira*^
-||*ccleaner*^
-||*privateinternetaccess*^
-||*expressvpn*^
-||*zenmate*^
-||*cyberghostvpn*^
-||*kape*^
-||*vpnmentor*^
-||*wizcase*^
-||*kik*^
-||*360totalsecurity*^
-||*ipcgames*^
+
 
 !Fake
 ublockorigin.com
