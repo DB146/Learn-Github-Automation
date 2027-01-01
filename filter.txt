@@ -49,7 +49,7 @@ www.reddit.com##button.button-small.button-brand.items-center.justify-center
 www.reddit.com##faceplate-partial.block.py-xs
 www.reddit.com##ul[data-faceplate-tracking-context][actioned]
 ! Reddit - Subreddit - Feed
-www.reddit.com###i18n-shreddit-feed-content
+!www.reddit.com###i18n-shreddit-feed-content
 
 
 
